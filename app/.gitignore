@@ -1,3 +1,5 @@
 
 # Biến môi trường (chứa mật khẩu)
 .env
+build
+.gradle
